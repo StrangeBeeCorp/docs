@@ -26,9 +26,11 @@ Any file format is supported for attachments.
 
 ## Sanitization
 
-To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML, XHTML, and SVG attachments by removing JavaScript and other unsafe content when it displays them. As a result, a displayed attachment can look different from the downloaded file.
+To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content out of HTML, XHTML, and SVG attachments when it displays them. As a result, a displayed attachment can look different from the downloaded file.
 
-Downloaded files contain the original attachment and aren't sanitized.
+TheHive can't display SVG attachments as images. Download the file to view the original image.
+
+Downloaded files contain the original attachment and aren't filtered.
 
 {% include-markdown "includes/attachment-download-warning.md" %}
 
