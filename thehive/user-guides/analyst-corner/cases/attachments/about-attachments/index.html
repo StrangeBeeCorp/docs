@@ -22063,8 +22063,9 @@
 <h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">#</a></h2>
 <p>Any file format is supported for attachments.</p>
 <h2 id="sanitization">Sanitization<a class="headerlink" href="#sanitization" title="Permanent link">#</a></h2>
-<p>To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML, XHTML, and SVG attachments by removing JavaScript and other unsafe content when it displays them. As a result, a displayed attachment can look different from the downloaded file.</p>
-<p>Downloaded files contain the original attachment and aren't sanitized.</p>
+<p>To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content out of HTML, XHTML, and SVG attachments when it displays them. As a result, a displayed attachment can look different from the downloaded file.</p>
+<p>TheHive can't display SVG attachments as images. Download the file to view the original image.</p>
+<p>Downloaded files contain the original attachment and aren't filtered.</p>
 <div class="admonition danger">
 <p class="admonition-title">Downloaded HTML, XHTML, and SVG attachments</p>
 <p>Any JavaScript in a downloaded HTML, XHTML, or SVG file runs when the file is opened in a browser. Open these files in a hardened environment.</p>

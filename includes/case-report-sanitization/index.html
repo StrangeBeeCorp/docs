@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML reports by removing JavaScript and some inline CSS when it displays them.">
+        <meta name="description" content="To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content, including some inline CSS, out of HTML reports when it displays them.">
       
       
       
@@ -77,7 +77,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Case report sanitization">
 
-<meta property="og:description" content="To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML reports by removing JavaScript and some inline CSS when it displays them.">
+<meta property="og:description" content="To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content, including some inline CSS, out of HTML reports when it displays them.">
 
 <meta property="og:site_name" content="TheHive 6 Documentation">
 <meta property="og:image" content="https://docs.strangebee.com/images/share/meta-open-graph.png">
@@ -88,7 +88,7 @@
 <!-- Twitter card  -->
 <meta name="twitter:title" content="Case report sanitization">
 
-<meta name="twitter:description" content="To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML reports by removing JavaScript and some inline CSS when it displays them.">
+<meta name="twitter:description" content="To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content, including some inline CSS, out of HTML reports when it displays them.">
 
 <meta name="twitter:image" content="https://docs.strangebee.com/images/share/meta-twitter-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -21620,8 +21620,8 @@
 
   <h1>Case report sanitization</h1>
 
-<p>To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML reports by removing JavaScript and some inline CSS when it displays them. As a result, a report preview can look different from the downloaded file.</p>
-<p>Saved and downloaded files contain the full report and aren't sanitized.</p>
+<p>To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content, including some inline CSS, out of HTML reports when it displays them. As a result, a report preview can look different from the downloaded file.</p>
+<p>Saved and downloaded files contain the full report and aren't filtered.</p>
 <div class="admonition danger">
 <p class="admonition-title">Downloaded HTML reports</p>
 <p>Any JavaScript in a downloaded HTML report runs when the file is opened in a browser. Open downloaded HTML reports in a hardened environment.</p>

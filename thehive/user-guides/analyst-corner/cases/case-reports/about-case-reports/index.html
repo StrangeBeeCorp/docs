@@ -21884,8 +21884,8 @@
 <li>Word</li>
 </ul>
 <h2 id="sanitization">Sanitization<a class="headerlink" href="#sanitization" title="Permanent link">#</a></h2>
-<p>To protect against cross-site scripting (XSS) attacks, TheHive sanitizes HTML reports by removing JavaScript and some inline CSS when it displays them. As a result, a report preview can look different from the downloaded file.</p>
-<p>Saved and downloaded files contain the full report and aren't sanitized.</p>
+<p>To reduce the risk of cross-site scripting (XSS) attacks, TheHive filters unsafe content, including some inline CSS, out of HTML reports when it displays them. As a result, a report preview can look different from the downloaded file.</p>
+<p>Saved and downloaded files contain the full report and aren't filtered.</p>
 <div class="admonition danger">
 <p class="admonition-title">Downloaded HTML reports</p>
 <p>Any JavaScript in a downloaded HTML report runs when the file is opened in a browser. Open downloaded HTML reports in a hardened environment.</p>
