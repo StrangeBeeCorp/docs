@@ -54,14 +54,14 @@ In this configuration:
           }
           remote.artery {
             canonical {
-              hostname = "10.1.2.1"
+              hostname = "192.0.2.1"
               port = 7355
             }
           }
           cluster.seed-nodes = [
-            "pekko://application@10.1.2.1:7355",
-            "pekko://application@10.1.2.2:7355",
-            "pekko://application@10.1.2.3:7355"
+            "pekko://application@192.0.2.1:7355",
+            "pekko://application@192.0.2.2:7355",
+            "pekko://application@192.0.2.3:7355"
           ]
 
           cluster.min-nr-of-members = 2
@@ -80,14 +80,14 @@ In this configuration:
           }
           remote.artery {
             canonical {
-              hostname = "10.1.2.2"
+              hostname = "192.0.2.2"
               port = 7355
             }
           }
           cluster.seed-nodes = [
-            "pekko://application@10.1.2.1:7355",
-            "pekko://application@10.1.2.2:7355",
-            "pekko://application@10.1.2.3:7355"
+            "pekko://application@192.0.2.1:7355",
+            "pekko://application@192.0.2.2:7355",
+            "pekko://application@192.0.2.3:7355"
           ]
 
           cluster.min-nr-of-members = 2
@@ -106,14 +106,14 @@ In this configuration:
           }
           remote.artery {
             canonical {
-              hostname = "10.1.2.3"
+              hostname = "192.0.2.3"
               port = 7355
             }
           }
           cluster.seed-nodes = [
-            "pekko://application@10.1.2.1:7355",
-            "pekko://application@10.1.2.2:7355",
-            "pekko://application@10.1.2.3:7355"
+            "pekko://application@192.0.2.1:7355",
+            "pekko://application@192.0.2.2:7355",
+            "pekko://application@192.0.2.3:7355"
           ]
 
           cluster.min-nr-of-members = 2
@@ -184,12 +184,12 @@ pekko {
       remote.artery {
         transport = tls-tcp
         canonical {
-          hostname = "10.1.2.1"
+          hostname = "192.0.2.1"
           port = 7355
         }
 
         ssl.config-ssl-engine {
-          key-store = "/etc/thehive/application.conf.d/certs/10.1.2.1.jks"
+          key-store = "/etc/thehive/application.conf.d/certs/192.0.2.1.jks"
           trust-store = "/etc/thehive/application.conf.d/certs/internal_ca.jks"
 
           key-store-password = "chamgeme"
@@ -201,9 +201,9 @@ pekko {
       }
       
       cluster.seed-nodes = [ 
-        "pekko://application@10.1.2.1:7355", 
-        "pekko://application@10.1.2.2:7355", 
-        "pekko://application@10.1.2.3:7355" 
+        "pekko://application@192.0.2.1:7355", 
+        "pekko://application@192.0.2.2:7355", 
+        "pekko://application@192.0.2.3:7355" 
       ]
 
       cluster.min-nr-of-members = 2

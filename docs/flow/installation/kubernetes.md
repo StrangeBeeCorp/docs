@@ -424,7 +424,7 @@ spec:
                   number: 8081
 ```
 
-When TheHive runs outside the cluster, the second Ingress exposes the `/api/` paths on the same host to TheHive only. Replace `<thehive_address_ranges>` with the addresses TheHive calls from, as comma-separated ranges in Classless Inter-Domain Routing (CIDR) notation, such as `192.168.1.10/32,192.168.1.11/32`. A CIDR range is an IP address followed by a prefix length. With a TheHive cluster, list every node:
+When TheHive runs outside the cluster, the second Ingress exposes the `/api/` paths on the same host to TheHive only. Replace `<thehive_address_ranges>` with the addresses TheHive calls from, as comma-separated ranges in Classless Inter-Domain Routing (CIDR) notation, such as `192.0.2.10/32,192.0.2.11/32`. A CIDR range is an IP address followed by a prefix length. With a TheHive cluster, list every node:
 
 ```yaml
 apiVersion: networking.k8s.io/v1

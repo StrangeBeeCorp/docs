@@ -133,7 +133,7 @@ A blocked connection fails the workflow step with the following error:
 egress guard: outbound connection to non-public address blocked
 ```
 
-Allowlist legitimate internal targets, such as TheHive or Cortex on a private network, or a locally hosted [LLM provider](../../thehive/administration/manage-llm-providers.md). List their address ranges under `modules.workers.activities.egress.allowlist` in Classless Inter-Domain Routing (CIDR) notation, an IP address followed by a prefix length: `192.168.1.0/24` covers a whole subnet, and `192.168.1.10/32` covers a single host. The shipped file carries the block as a comment: uncomment it and fill it in, then recreate the service with `docker compose up -d --force-recreate thehive-flow`:
+Allowlist legitimate internal targets, such as TheHive or Cortex on a private network, or a locally hosted [LLM provider](../../thehive/administration/manage-llm-providers.md). List their address ranges under `modules.workers.activities.egress.allowlist` in Classless Inter-Domain Routing (CIDR) notation, an IP address followed by a prefix length: `192.0.2.0/24` covers a whole subnet, and `192.0.2.10/32` covers a single host. The shipped file carries the block as a comment: uncomment it and fill it in, then recreate the service with `docker compose up -d --force-recreate thehive-flow`:
 
 ```yaml
 modules:

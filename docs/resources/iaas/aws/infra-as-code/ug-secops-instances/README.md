@@ -110,7 +110,7 @@ The default username is `ubuntu` in all our AMIs.
 
     ```
     Host bastion
-            HostName 1.2.3.4 (public ip)
+            HostName 203.0.113.10 (public ip)
             User ubuntu
             Port 22
             IdentityFile ~/.ssh/id_rsa_private_key_for_bastion

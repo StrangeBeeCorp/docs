@@ -48,12 +48,12 @@ In this configuration:
             }
             remote.artery {
               canonical {
-                  {==hostname = "10.1.2.1"==}
+                  {==hostname = "192.0.2.1"==}
                   port = 2551
               }
             }
             # seed node list contains at least one active node
-            cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]
+            cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]
         }
         ```
 
@@ -70,12 +70,12 @@ In this configuration:
             }
             remote.artery {
             canonical {
-                {==hostname = "10.1.2.2"==}
+                {==hostname = "192.0.2.2"==}
                 port = 2551
             }
             }
             # seed node list contains at least one active node
-            cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]
+            cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]
         }
         ```
 
@@ -91,12 +91,12 @@ In this configuration:
             }
             remote.artery {
             canonical {
-                {==hostname = "10.1.2.3"==}
+                {==hostname = "192.0.2.3"==}
                 port = 2551
             }
             }
             # seed node list contains at least one active node
-            cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]
+            cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]
         }
         ```
 
@@ -169,12 +169,12 @@ akka {
       remote.artery {
         {==transport = tls-tcp==}
         canonical {
-          hostname = "10.1.2.1"
+          hostname = "192.0.2.1"
           port = 2551
         }
 
         ssl.config-ssl-engine {
-          key-store = "/etc/thehive/application.conf.d/certs/10.1.2.1.jks"
+          key-store = "/etc/thehive/application.conf.d/certs/192.0.2.1.jks"
           trust-store = "/etc/thehive/application.conf.d/certs/internal_ca.jks"
 
           key-store-password = "chamgeme"
@@ -185,7 +185,7 @@ akka {
         }
       }
     # seed node list contains at least one active node
-      cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]
+      cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]
     }
     ```
 

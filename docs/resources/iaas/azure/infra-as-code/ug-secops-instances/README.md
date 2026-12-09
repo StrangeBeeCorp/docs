@@ -70,7 +70,7 @@ The default username for both the bastion host and TheHive instance is `azureuse
 !!! Example ""
 		```
 		Host bastion
-			HostName 1.2.3.4 (public ip)
+			HostName 203.0.113.10 (public ip)
 			User azureuser
 			Port 22
 			IdentityFile ~/.ssh/id_rsa_private_key_for_bastion
@@ -144,7 +144,7 @@ The same configuration can be achieved by updating your `SSH config` file to inc
 
 		```
 		Host bastion
-			HostName 1.2.3.4 (public ip)
+			HostName 203.0.113.10 (public ip)
 			User azureuser
 			Port 22
 			IdentityFile ~/.ssh/id_rsa_private_key_for_bastion

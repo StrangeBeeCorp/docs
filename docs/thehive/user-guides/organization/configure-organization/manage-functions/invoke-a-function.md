@@ -24,11 +24,11 @@ Invoke a [function](about-functions.md) in TheHive.
         "eventId": "d9ec98b1-410f-40eb-8634-cfe189749da6",
         "date": "2021-06-05T12:45:36.698Z",
         "title": "An intrusion was detected",
-        "details": "An intrusion was detected on the server 10.10.43.2",
+        "details": "An intrusion was detected on the server 192.0.2.43",
         "data": [
-            {"kind": "ip", "value": "10.10.43.2", "name": "server-ip" },
+            {"kind": "ip", "value": "192.0.2.43", "name": "server-ip" },
             {"kind": "name", "value": "root", "name": "login" },
-            {"kind": "ip", "value": "92.43.123.1", "name": "origin" }
+            {"kind": "ip", "value": "203.0.113.1", "name": "origin" }
         ]
     }
     '

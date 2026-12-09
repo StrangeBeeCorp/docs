@@ -76,7 +76,7 @@ Here is a step-by-step guide to reviewing banned IP addresses on Fail2ban:
 Use the following command to remove the ban on a specific IP address. Replace `jail_name` with the jail's name and `IP_address` with the specific IP address you want to unban:
 
 ```bash
-sudo fail2ban-client set thehive unbanip 1.1.1.1
+sudo fail2ban-client set thehive unbanip 203.0.113.1
 ```
 
 &nbsp;

@@ -522,7 +522,7 @@ It returns a JSON response with the following structure:
   "analyzerId": "220483fde9608c580fb6a2508ff3d2d3",
   "analyzerName": "Abuse_Finder_2_0",
   "status": "Success",
-  "data": "8.8.8.8",
+  "data": "198.51.100.8",
   "parameters": "{}",
   "tlp": 0,
   "message": "",
@@ -554,7 +554,7 @@ It returns a JSON response with the structure below. If the job is not yet compl
   "analyzerId": "220483fde9608c580fb6a2508ff3d2d3",
   "analyzerName": "Abuse_Finder_2_0",
   "status": "Success",
-  "data": "8.8.8.8",
+  "data": "198.51.100.8",
   "parameters": "{}",
   "tlp": 0,
   "message": "",
@@ -573,7 +573,7 @@ It returns a JSON response with the structure below. If the job is not yet compl
         {
           "predicate": "Address",
           "namespace": "Abuse_Finder",
-          "value": "network-abuse@google.com",
+          "value": "abuse@example.com",
           "level": "info"
         }
       ]
@@ -582,13 +582,13 @@ It returns a JSON response with the structure below. If the job is not yet compl
       "abuse_finder": {
         "raw": "...",
         "abuse": [
-          "network-abuse@google.com"
+          "abuse@example.com"
         ],
         "names": [
-          "Google LLC",
-          "Level 3 Parent, LLC"
+          "Example Corp",
+          "Example Transit Corp"
         ],
-        "value": "8.8.8.8"
+        "value": "198.51.100.8"
       }
     },
     "success": true,
@@ -620,7 +620,7 @@ It returns a JSON array with the following structure:
   {
     "dataType": "ip",
     "createdBy": "demo",
-    "data": "8.8.8.8",
+    "data": "198.51.100.8",
     "tlp": 0,
     "createdAt": 1525432900553,
     "id": "AWMq4tvLjidKq_asiwcl"
@@ -766,7 +766,7 @@ for all the other types of observables, the request is:
 
 ```bash
 curl -XPOST -H 'Authorization: Bearer **API_KEY**' -H 'Content-Type: application/json' 'https://CORTEX_APP_URL:9001/api/analyzer/ANALYZER_ID/run' -d '{
-  "data":"8.8.8.8",
+  "data":"198.51.100.8",
   "dataType":"ip",
   "tlp":0,
   "message": "A message that can be accessed from the analyzer",
@@ -783,7 +783,7 @@ To force bypassing the cache, one can add the following query parameter: `force=
 
 ```bash
 curl -XPOST -H 'Authorization: Bearer **API_KEY**' -H 'Content-Type: application/json' 'https://CORTEX_APP_URL:9001/api/analyzer/ANALYZER_ID/run?force=1' -d '{
-  "data":"8.8.8.8",
+  "data":"198.51.100.8",
   "dataType":"ip",
   "tlp":0,
   "message": "A message that can be accessed from the analyzer",

@@ -981,7 +981,7 @@ vrrp_instance VI_1 {
     virtual_router_id 51
     priority 101
     virtual_ipaddress {
-        10.10.1.50/24 brd 10.10.1.255 dev eth0 scope global
+        192.0.2.50/24 brd 192.0.2.255 dev eth0 scope global
     }
     track_script {
         chk_haproxy
