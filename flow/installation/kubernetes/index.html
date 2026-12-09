@@ -22305,7 +22305,7 @@ curl<span class="w"> </span>-fsS<span class="w"> </span>http://127.0.0.1:9090/re
 <span class="w">                </span><span class="nt">port</span><span class="p">:</span>
 <span class="w">                  </span><span class="nt">number</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8081</span>
 </code></pre></div>
-<p>When TheHive runs outside the cluster, the second Ingress exposes the <code>/api/</code> paths on the same host to TheHive only. Replace <code>&lt;thehive_address_ranges&gt;</code> with the addresses TheHive calls from, as comma-separated ranges in Classless Inter-Domain Routing (CIDR) notation, such as <code>192.168.1.10/32,192.168.1.11/32</code>. A CIDR range is an IP address followed by a prefix length. With a TheHive cluster, list every node:</p>
+<p>When TheHive runs outside the cluster, the second Ingress exposes the <code>/api/</code> paths on the same host to TheHive only. Replace <code>&lt;thehive_address_ranges&gt;</code> with the addresses TheHive calls from, as comma-separated ranges in Classless Inter-Domain Routing (CIDR) notation, such as <code>192.0.2.10/32,192.0.2.11/32</code>. A CIDR range is an IP address followed by a prefix length. With a TheHive cluster, list every node:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">networking.k8s.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ingress</span>
 <span class="nt">metadata</span><span class="p">:</span>

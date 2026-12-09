@@ -21808,12 +21808,12 @@
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">remote.artery {</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">canonical {</span>
-<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "10.1.2.1"</mark></span>
+<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "192.0.2.1"</mark></span>
 <span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">port = 2551</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain"># seed node list contains at least one active node</span>
-<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]</span>
+<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]</span>
 <span class="l l-Scalar l-Scalar-Plain">}</span>
 </code></pre></div>
 </div>
@@ -21826,12 +21826,12 @@
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">remote.artery {</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">canonical {</span>
-<span class="w">        </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "10.1.2.2"</mark></span>
+<span class="w">        </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "192.0.2.2"</mark></span>
 <span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">port = 2551</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain"># seed node list contains at least one active node</span>
-<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]</span>
+<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]</span>
 <span class="l l-Scalar l-Scalar-Plain">}</span>
 </code></pre></div>
 </div>
@@ -21844,12 +21844,12 @@
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">remote.artery {</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">canonical {</span>
-<span class="w">        </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "10.1.2.3"</mark></span>
+<span class="w">        </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">hostname = "192.0.2.3"</mark></span>
 <span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">port = 2551</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain"># seed node list contains at least one active node</span>
-<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]</span>
+<span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]</span>
 <span class="l l-Scalar l-Scalar-Plain">}</span>
 </code></pre></div>
 </div>
@@ -21926,12 +21926,12 @@
 <span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">remote.artery {</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain"><mark class="critic">transport = tls-tcp</mark></span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">canonical {</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">hostname = "10.1.2.1"</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">hostname = "192.0.2.1"</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">port = 2551</span>
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">ssl.config-ssl-engine {</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">key-store = "/etc/thehive/application.conf.d/certs/10.1.2.1.jks"</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">key-store = "/etc/thehive/application.conf.d/certs/192.0.2.1.jks"</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">trust-store = "/etc/thehive/application.conf.d/certs/internal_ca.jks"</span>
 
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">key-store-password = "chamgeme"</span>
@@ -21942,7 +21942,7 @@
 <span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">}</span>
 <span class="l l-Scalar l-Scalar-Plain"># seed node list contains at least one active node</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@10.1.2.1:2551", "akka://application@10.1.2.2:2551", "akka://application@10.1.2.3:2551" ]</span>
+<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">cluster.seed-nodes = [ "akka://application@192.0.2.1:2551", "akka://application@192.0.2.2:2551", "akka://application@192.0.2.3:2551" ]</span>
 <span class="l l-Scalar l-Scalar-Plain">}</span>
 </code></pre></div>
 <p>Be sure to apply the same configuration principles to all other nodes and restart all services afterward.</p>
