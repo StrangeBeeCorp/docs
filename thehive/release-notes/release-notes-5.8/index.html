@@ -19112,6 +19112,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#583-december-10-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.8.3 - December 10, 2026
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#582-november-19-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -21792,8 +21803,33 @@
 <p class="admonition-title">Avoid version 5.8.0</p>
 <p>Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. If you run this version, upgrade to the latest 5.8 patch release.</p>
 </div>
-<h2 id="582-november-19-2026">5.8.2 - November 19, 2026<a class="headerlink" href="#582-november-19-2026" title="Permanent link">#</a></h2>
+<h2 id="583-december-10-2026">5.8.3 - December 10, 2026<a class="headerlink" href="#583-december-10-2026" title="Permanent link">#</a></h2>
 <h3 id="fixes">Fixes<a class="headerlink" href="#fixes" title="Permanent link">#</a></h3>
+<ul>
+<li>Alert feeders:<ul>
+<li>Ensured alert feeders run reliably after TheHive restarts, such as a nightly maintenance restart. Feeders no longer fail when many of them start at the same time, or when many are created in a row while TheHive is running. After a restart, alert feeders wait between 5 and 6 minutes by default before their first run. The <a href="../../configuration/update-service-configuration/#adjust-the-alert-feeder-startup-delay"><code>alertFeeder.scheduling.startupDelay</code></a> setting controls this delay.</li>
+<li>Resolved the error returned by <strong>Test connection</strong> when an alert feeder keeps the default settings of its drawer. An invalid SSL configuration now returns a validation error instead of a server error.</li>
+</ul>
+</li>
+<li>Alerts: Corrected the start date suggested when creating a case from an alert in the alert list, the alert preview, or the similar alerts lists. The form now shows the alert date, as it already did from the alert details page, instead of the current date.</li>
+<li>Observables: Prevented observables imported from a Cortex analyzer report from showing a similarity indicator caused by the report itself. Matches in other cases and alerts still show.</li>
+<li>Cases: Refreshed the assignee list of a case as soon as its ownership or sharing changes, instead of listing the users of the previous organization until the page was reloaded.</li>
+<li>Users: Ensured that deleting a user also deletes the private views they created, and that removing a user from an organization deletes their private views in that organization. Shared views are kept.</li>
+<li>Case reports: Added the time to every date in case reports, including task, observable, TTP, and alert dates, and date custom fields.</li>
+<li>Markdown: Restored correct editing after pasting text with Windows line breaks into a Markdown editor in Safari or a Chromium-based browser.</li>
+<li>Audit: Recorded an entry in the audit log when a license is added, activated, deactivated, or deleted.</li>
+<li>API:<ul>
+<li>Corrected the MITRE ATT&amp;CK catalog import status returned by <code>GET /api/v1/status/public</code>, which stayed <code>Idle</code> after a restart instead of <code>Complete</code> when the catalog was already imported.</li>
+<li>Documented the format of error responses in the OpenAPI specification.</li>
+</ul>
+</li>
+</ul>
+<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<ul>
+<li>This update includes one patch addressing a vulnerability. It hasn't been exploited in the wild. Further details will be provided in our <a href="https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025">security bulletin</a>, in line with our <a href="https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md">Responsible Vulnerability Disclosure Policy</a>.</li>
+</ul>
+<h2 id="582-november-19-2026">5.8.2 - November 19, 2026<a class="headerlink" href="#582-november-19-2026" title="Permanent link">#</a></h2>
+<h3 id="fixes_1">Fixes<a class="headerlink" href="#fixes_1" title="Permanent link">#</a></h3>
 <ul>
 <li>SLA: Ensured that the Time to acknowledge and Time to qualify SLAs of an alert are resolved as soon as the alert is merged into a case or used to create one. The SLAs of the case are evaluated at the same time.</li>
 <li>Alert feeders: Resolved OAuth 2.0 authentication failures when the token endpoint answers with a success status other than 200, such as 201. This unblocks alert ingestion from CrowdStrike and from any other source whose token endpoint answers this way. When the response contains no access token, TheHive no longer writes the response body to its logs.</li>
@@ -21802,7 +21838,7 @@
 <li>Pages: Kept the copy link and delete actions reachable in the page lists of cases and the Knowledge Base when a page title is long. Long titles are now shortened, and the full title appears on hover.</li>
 <li>Dashboards: Ensured the field picker in dashboard widget and report template filters stays open, instead of closing on its own when the filter panel refreshes.</li>
 </ul>
-<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
 <ul>
 <li>Docker image: Updated the bundled Java 11 runtime and removed the eMudhra emSign root certificate authorities from the trusted certificates.</li>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
@@ -21813,7 +21849,7 @@
 <ul>
 <li>Lists: The case number in the alert list and the links in the Details column of the case and alert lists can now be opened in a new browser tab.</li>
 </ul>
-<h3 id="fixes_1">Fixes<a class="headerlink" href="#fixes_1" title="Permanent link">#</a></h3>
+<h3 id="fixes_2">Fixes<a class="headerlink" href="#fixes_2" title="Permanent link">#</a></h3>
 <ul>
 <li>Alerts: Restored the alert description in the description field when <a href="../../user-guides/analyst-corner/alerts/create-a-case-from-an-alert/">creating a case from a single alert</a>. When the selected case template also has a description, the field now shows the template description followed by the alert description. Before versions 5.6.7 and 5.7.6, the alert description replaced the template description.</li>
 <li>Cases: Ensured that removing a case share through the API revokes the organization's access to the case.</li>
@@ -21823,7 +21859,7 @@
 <li>Filters: Resolved a blank page that appeared when switching an existing text filter to the "is empty" operator.</li>
 <li>Audit: Ensured the audit log keeps the full details of a deleted case or alert, instead of only its identifiers.</li>
 </ul>
-<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
+<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
@@ -21870,13 +21906,13 @@
 <p>The separate Cortex and MISP status icons at the bottom of the left navigation bar are replaced by a single health indicator that covers every configured connector, including Cortex, MISP, and Email Intake.</p>
 <h4 id="iam-authentication-for-s3-storage-on-aws-eks">IAM authentication for S3 storage on AWS EKS<a class="headerlink" href="#iam-authentication-for-s3-storage-on-aws-eks" title="Permanent link">#</a></h4>
 <p>TheHive running on Amazon EKS can now authenticate to Amazon S3 with IAM Roles for Service Accounts (IRSA) or EKS Pod Identity, instead of a static access key and secret key stored in the configuration file.</p>
-<h3 id="fixes_2">Fixes<a class="headerlink" href="#fixes_2" title="Permanent link">#</a></h3>
+<h3 id="fixes_3">Fixes<a class="headerlink" href="#fixes_3" title="Permanent link">#</a></h3>
 <h4 id="api">API<a class="headerlink" href="#api" title="Permanent link">#</a></h4>
 <ul>
 <li>Rejected invalid request bodies on the authentication configuration endpoints, which previously accepted malformed payloads.</li>
 <li>Clarified the validation message returned when an enum value is invalid.</li>
 </ul>
-<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
+<h3 id="security_3">Security<a class="headerlink" href="#security_3" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
