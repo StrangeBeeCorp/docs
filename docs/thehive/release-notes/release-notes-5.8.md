@@ -15,6 +15,28 @@
 !!! warning "Avoid version 5.8.0"
     Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. If you run this version, upgrade to the latest 5.8 patch release.
 
+## 5.8.3 - December 10, 2026
+
+### Fixes
+
+* Alert feeders:
+    * Ensured alert feeders run reliably after TheHive restarts, such as a nightly maintenance restart. Feeders no longer fail when many of them start at the same time, or when many are created in a row while TheHive is running. After a restart, alert feeders wait between 5 and 6 minutes by default before their first run. The [`alertFeeder.scheduling.startupDelay`](../configuration/update-service-configuration.md#adjust-the-alert-feeder-startup-delay) setting controls this delay.
+    * Resolved the error returned by **Test connection** when an alert feeder keeps the default settings of its drawer. An invalid SSL configuration now returns a validation error instead of a server error.
+* Alerts: Corrected the start date suggested when creating a case from an alert in the alert list, the alert preview, or the similar alerts lists. The form now shows the alert date, as it already did from the alert details page, instead of the current date.
+* Observables: Prevented observables imported from a Cortex analyzer report from showing a similarity indicator caused by the report itself. Matches in other cases and alerts still show.
+* Cases: Refreshed the assignee list of a case as soon as its ownership or sharing changes, instead of listing the users of the previous organization until the page was reloaded.
+* Users: Ensured that deleting a user also deletes the private views they created, and that removing a user from an organization deletes their private views in that organization. Shared views are kept.
+* Case reports: Added the time to every date in case reports, including task, observable, TTP, and alert dates, and date custom fields.
+* Markdown: Restored correct editing after pasting text with Windows line breaks into a Markdown editor in Safari or a Chromium-based browser.
+* Audit: Recorded an entry in the audit log when a license is added, activated, deactivated, or deleted.
+* API:
+    * Corrected the MITRE ATT&CK catalog import status returned by `GET /api/v1/status/public`, which stayed `Idle` after a restart instead of `Complete` when the catalog was already imported.
+    * Documented the format of error responses in the OpenAPI specification.
+
+### Security
+
+* This update includes one patch addressing a vulnerability. It hasn't been exploited in the wild. Further details will be provided in our [security bulletin](https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025), in line with our [Responsible Vulnerability Disclosure Policy](https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md).
+
 ## 5.8.2 - November 19, 2026
 
 ### Fixes

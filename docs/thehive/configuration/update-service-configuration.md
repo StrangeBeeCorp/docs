@@ -193,6 +193,46 @@ To update this setting, follow the steps below.
 
 5. Restart TheHive service.
 
+## Adjust the alert feeder startup delay
+
+<!-- md:version 5.8.3 --> <!-- md:license Platinum --> <!-- md:license ONE -->
+
+After a restart, TheHive waits before the first run of each [alert feeder](../user-guides/organization/configure-organization/manage-feeders/about-feeders.md). This delay gives TheHive time to finish starting, so that feeders calling TheHive itself can reach it. Change the delay to start alert feeders sooner or later after a restart.
+
+The delay applies to every organization on the platform. It doesn't apply to an alert feeder created, edited, or turned on while TheHive is running.
+
+Two settings control when alert feeders first run:
+
+| Setting | Description | Default |
+|---------|-------------|---------|
+| `alertFeeder.scheduling.startupDelay` | Time TheHive waits after a restart before the first run of each alert feeder. | `5 minutes` |
+| `alertFeeder.scheduling.maxRandomRunMinutesDelay` | Maximum random time, in whole minutes, added to the first run of each alert feeder, so that alert feeders don't all start at once. Applies after a restart and when an alert feeder is created, edited, or turned on. | `1` |
+
+With the default values, each alert feeder first runs between 5 and 6 minutes after a restart.
+
+To update the startup delay, follow the steps below.
+
+1. Stop TheHive service.
+
+    {% include-markdown "includes/service-commands.md" %}
+
+2. Open the `application.conf` file using a text editor.
+
+3. Add the following configuration:
+
+    ```yaml
+    alertFeeder.scheduling.startupDelay = <startup_delay>
+    ```
+
+    Replace `<startup_delay>` with a duration, such as `2 minutes`.
+
+    !!! warning "Invalid duration"
+        If the value isn't a valid duration, such as an empty value, no alert feeder runs after the restart.
+
+4. Save your modifications in the `application.conf` file.
+
+5. Restart TheHive service.
+
 <h2>Next steps</h2>
 
 * [Perform Initial Login and Setup as an Admin](../administration/perform-initial-setup-as-admin.md)

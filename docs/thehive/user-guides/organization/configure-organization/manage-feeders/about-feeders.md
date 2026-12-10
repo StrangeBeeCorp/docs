@@ -13,6 +13,8 @@ Alert feeders automate data retrieval at defined frequencies from external servi
 
 Alert feeders perform unidirectional data retrieval only. In addition to alerts, alert feeders can generate cases and tasks.
 
+<!-- md:version 5.8.3 --> After a TheHive restart, alert feeders wait before their first run. Administrators can [adjust this startup delay](../../../../configuration/update-service-configuration.md#adjust-the-alert-feeder-startup-delay).
+
 ## Feeder functions
 
 !!! tip "Feeder function examples"
