@@ -12,8 +12,10 @@
 
     The changes on comments, pages, and tags may take some time to complete, depending on the number of these items in your database. Upgrading from version 5.5 or earlier also applies the [schema changes of version 5.6](release-notes-5.6.md). Plan a maintenance window accordingly.
 
-!!! warning "Avoid version 5.8.0"
-    Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. If you run this version, upgrade to the latest 5.8 patch release.
+!!! warning "Avoid versions 5.8.0 and 5.8.3"
+    Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. In version 5.8.3, the login page reloads every few seconds and clears what users are entering, which makes it hard to log in. Version 5.8.4 will fix this issue and will be released soon.
+
+    Don't install version 5.8.3 or upgrade to it. If you run one of these versions, upgrade to version 5.8.4 when it's available.
 
 ## 5.8.3 - December 10, 2026
 
