@@ -13,17 +13,23 @@
     The changes on comments, pages, and tags may take some time to complete, depending on the number of these items in your database. Upgrading from version 5.5 or earlier also applies the [schema changes of version 5.6](release-notes-5.6.md). Plan a maintenance window accordingly.
 
 !!! warning "Avoid versions 5.8.0 and 5.8.3"
-    Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. In version 5.8.3, the login page reloads every few seconds and clears what users are entering, which makes it hard to log in. Version 5.8.4 will fix this issue and will be released soon.
+    Version 5.8.0 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.8.1. Version 5.8.3 contains a regression that reloads the login page every few seconds and clears what users are entering, fixed in version 5.8.4. If you run one of these versions, upgrade to the latest 5.8 patch release.
 
-    Don't install version 5.8.3 or upgrade to it. If you run one of these versions, upgrade to version 5.8.4 when it's available.
+## 5.8.4 - December 16, 2026
+
+### Fixes
+
+* Authentication: Stopped the login page from reloading every few seconds and clearing what users were entering, which made it hard to log in.
 
 ## 5.8.3 - December 10, 2026
+
+Last update: December 16, 2026
 
 ### Fixes
 
 * Alert feeders:
     * Ensured alert feeders run reliably after TheHive restarts, such as a nightly maintenance restart. Feeders no longer fail when many of them start at the same time, or when many are created in a row while TheHive is running. After a restart, alert feeders wait between 5 and 6 minutes by default before their first run. The [`alertFeeder.scheduling.startupDelay`](../configuration/update-service-configuration.md#adjust-the-alert-feeder-startup-delay) setting controls this delay.
-    * Resolved the error returned by **Test connection** when an alert feeder keeps the default settings of its drawer. An invalid SSL configuration now returns a validation error instead of a server error.
+    * Resolved the error that made **Test connection** fail in the alert feeder drawer, even for a valid configuration. An invalid configuration now returns a validation error instead of a server error.
 * Alerts: Corrected the start date suggested when creating a case from an alert in the alert list, the alert preview, or the similar alerts lists. The form now shows the alert date, as it already did from the alert details page, instead of the current date.
 * Observables: Prevented observables imported from a Cortex analyzer report from showing a similarity indicator caused by the report itself. Matches in other cases and alerts still show.
 * Cases: Refreshed the assignee list of a case as soon as its ownership or sharing changes, instead of listing the users of the previous organization until the page was reloaded.
