@@ -8,6 +8,17 @@
 !!! warning "Avoid versions 5.7.1 and 5.7.6"
     Version 5.7.1 contains a bug that prevents TheHive from retrieving Cortex job results, fixed in version 5.7.2. Version 5.7.6 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.7.7. If you run one of these versions, upgrade to the latest 5.7 patch release.
 
+## 5.7.9 - December 17, 2026
+
+### Fixes
+
+* Authentication: Prevented TheHive from gradually running out of threads. Each change to the authentication providers created unused copies of the authentication service that were never released.
+
+### Security
+
+* This update fixes one vulnerability. Exploiting it requires a valid TheHive account. No exploitation has been reported to StrangeBee. Further details will be provided in our [security bulletin](https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025), in line with our [Responsible Vulnerability Disclosure Policy](https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md).
+* Dependencies: Patched several CVEs reported in third-party libraries.
+
 ## 5.7.8 - October 22, 2026
 
 ### Fixes
