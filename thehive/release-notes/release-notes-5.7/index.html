@@ -19140,6 +19140,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#579-december-17-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.7.9 - December 17, 2026
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#578-october-22-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -21851,25 +21862,35 @@
 <p class="admonition-title">Avoid versions 5.7.1 and 5.7.6</p>
 <p>Version 5.7.1 contains a bug that prevents TheHive from retrieving Cortex job results, fixed in version 5.7.2. Version 5.7.6 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.7.7. If you run one of these versions, upgrade to the latest 5.7 patch release.</p>
 </div>
-<h2 id="578-october-22-2026">5.7.8 - October 22, 2026<a class="headerlink" href="#578-october-22-2026" title="Permanent link">#</a></h2>
+<h2 id="579-december-17-2026">5.7.9 - December 17, 2026<a class="headerlink" href="#579-december-17-2026" title="Permanent link">#</a></h2>
 <h3 id="fixes">Fixes<a class="headerlink" href="#fixes" title="Permanent link">#</a></h3>
+<ul>
+<li>Authentication: Prevented TheHive from gradually running out of threads. Each change to the authentication providers created unused copies of the authentication service that were never released.</li>
+</ul>
+<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<ul>
+<li>This update fixes one vulnerability. Exploiting it requires a valid TheHive account. No exploitation has been reported to StrangeBee. Further details will be provided in our <a href="https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025">security bulletin</a>, in line with our <a href="https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md">Responsible Vulnerability Disclosure Policy</a>.</li>
+<li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
+</ul>
+<h2 id="578-october-22-2026">5.7.8 - October 22, 2026<a class="headerlink" href="#578-october-22-2026" title="Permanent link">#</a></h2>
+<h3 id="fixes_1">Fixes<a class="headerlink" href="#fixes_1" title="Permanent link">#</a></h3>
 <ul>
 <li>Dashboards: Ensured the field picker in dashboard widget and report template filters stays open, instead of closing on its own when the filter panel refreshes.</li>
 <li>Cortex integration: Prevented TheHive from freezing while importing a Cortex analyzer report that contains a large number of artifacts (+1000).</li>
 </ul>
-<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
 <h2 id="577-october-7-2026">5.7.7 - October 7, 2026<a class="headerlink" href="#577-october-7-2026" title="Permanent link">#</a></h2>
 <p>Last update: October 20, 2026</p>
-<h3 id="fixes_1">Fixes<a class="headerlink" href="#fixes_1" title="Permanent link">#</a></h3>
+<h3 id="fixes_2">Fixes<a class="headerlink" href="#fixes_2" title="Permanent link">#</a></h3>
 <ul>
 <li>Alerts: Restored the alert description in the description field when <a href="../../user-guides/analyst-corner/alerts/create-a-case-from-an-alert/">creating a case from a single alert</a>. When the selected case template also has a description, the field now shows the template description followed by the alert description. Up to version 5.7.5, the alert description replaced the template description.</li>
 <li>Observables: Corrected file observables in cases created from alerts, which were counted but not listed as related observables in other cases and alerts containing the same file.</li>
 <li>Audit: Ensured the audit log keeps the full details of a deleted case or alert, instead of only its identifiers.</li>
 </ul>
-<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
+<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
@@ -21880,7 +21901,7 @@
 <li>Alerts: Alert feeder authentication keys and bearer tokens now accept up to 8192 characters, so long OAuth and JWT tokens can be saved.</li>
 <li>Users: Extended the audit trail to cover all user management actions.</li>
 </ul>
-<h3 id="fixes_2">Fixes<a class="headerlink" href="#fixes_2" title="Permanent link">#</a></h3>
+<h3 id="fixes_3">Fixes<a class="headerlink" href="#fixes_3" title="Permanent link">#</a></h3>
 <ul>
 <li>Alerts: Corrected case creation from an alert, which duplicated the alert description and hid the case template description when a template was selected.</li>
 <li>Cases: Ensured the time to resolve is calculated when a case is closed directly from the "New" status.</li>
@@ -21891,22 +21912,22 @@
 <li>Search: Corrected index handling so the search index is no longer dropped when indexing is turned off, which lets a new index be created correctly.</li>
 <li>Other: Preserved user and organization details in log entries during asynchronous request processing.</li>
 </ul>
-<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
+<h3 id="security_3">Security<a class="headerlink" href="#security_3" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
 <h2 id="575-july-29-2026">5.7.5 - July 29, 2026<a class="headerlink" href="#575-july-29-2026" title="Permanent link">#</a></h2>
-<h3 id="fixes_3">Fixes<a class="headerlink" href="#fixes_3" title="Permanent link">#</a></h3>
+<h3 id="fixes_4">Fixes<a class="headerlink" href="#fixes_4" title="Permanent link">#</a></h3>
 <ul>
 <li>Custom fields: Corrected custom field updates so a new value replaces the existing one instead of being added to the list.</li>
 <li>Notifications: Prevented locked and external users from receiving notifications.</li>
 </ul>
-<h3 id="security_3">Security<a class="headerlink" href="#security_3" title="Permanent link">#</a></h3>
+<h3 id="security_4">Security<a class="headerlink" href="#security_4" title="Permanent link">#</a></h3>
 <ul>
 <li>Updated third-party libraries to address known security vulnerabilities.</li>
 </ul>
 <h2 id="574-july-23-2026">5.7.4 - July 23, 2026<a class="headerlink" href="#574-july-23-2026" title="Permanent link">#</a></h2>
-<h3 id="fixes_4">Fixes<a class="headerlink" href="#fixes_4" title="Permanent link">#</a></h3>
+<h3 id="fixes_5">Fixes<a class="headerlink" href="#fixes_5" title="Permanent link">#</a></h3>
 <ul>
 <li>Cases: Restored similar case and alert suggestions, which had stopped appearing due to an incompatible search query.</li>
 <li>Observable search: Corrected observable data search so the <code>like</code> operator now matches substrings correctly.</li>
@@ -21915,7 +21936,7 @@
 <li>Dashboards: Corrected radar widgets so case status and stage values display the correct label instead of appearing blank, and corrected dashboard widgets so sub-aggregation filters combined with custom field aggregations return accurate results.</li>
 <li>Integrations: Prevented MISP file upload requests from following redirects.</li>
 </ul>
-<h3 id="security_4">Security<a class="headerlink" href="#security_4" title="Permanent link">#</a></h3>
+<h3 id="security_5">Security<a class="headerlink" href="#security_5" title="Permanent link">#</a></h3>
 <ul>
 <li>Case report: Added a banner to report previews noting that HTML is sanitized to prevent cross-site scripting (XSS).</li>
 <li>API: Extended the CSP security header to cover case reports and attachment downloads.</li>
@@ -21928,7 +21949,7 @@
 <li>Authentication: Added informational logs to the LDAP synchronization process, covering sync start and end, search parameters, and per-user group and profile mappings.</li>
 <li>Alerts: The <code>externalLink</code> field accepts up to 4096 characters when <a href="https://docs.strangebee.com/thehive/api-docs/#tag/Alert/operation/Create%20Alert" target="_blank">creating</a> or <a href="https://docs.strangebee.com/thehive/api-docs/#tag/Alert/operation/Update%20Alert" target="_blank">updating</a> an alert through the API.</li>
 </ul>
-<h3 id="fixes_5">Fixes<a class="headerlink" href="#fixes_5" title="Permanent link">#</a></h3>
+<h3 id="fixes_6">Fixes<a class="headerlink" href="#fixes_6" title="Permanent link">#</a></h3>
 <h4 id="cases">Cases<a class="headerlink" href="#cases" title="Permanent link">#</a></h4>
 <ul>
 <li>Resolved an issue where deleting a case left some attachments behind in storage.</li>
@@ -21957,20 +21978,20 @@
 <ul>
 <li>Improved query execution by reordering filter steps and removing an unnecessary barrier.</li>
 </ul>
-<h3 id="security_5">Security<a class="headerlink" href="#security_5" title="Permanent link">#</a></h3>
+<h3 id="security_6">Security<a class="headerlink" href="#security_6" title="Permanent link">#</a></h3>
 <ul>
 <li>API: Added HTTP security headers to server responses.</li>
 <li>Case report: Sanitized HTML content in case reports to prevent cross-site scripting (XSS).</li>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
 <h2 id="572-april-30-2026">5.7.2 - April 30, 2026<a class="headerlink" href="#572-april-30-2026" title="Permanent link">#</a></h2>
-<h3 id="fixes_6">Fixes<a class="headerlink" href="#fixes_6" title="Permanent link">#</a></h3>
+<h3 id="fixes_7">Fixes<a class="headerlink" href="#fixes_7" title="Permanent link">#</a></h3>
 <ul>
 <li>Analyzers reports: Resolved an error that prevented Cortex jobs from being processed correctly.</li>
 </ul>
 <h2 id="571-april-20-2026">5.7.1 - April 20, 2026<a class="headerlink" href="#571-april-20-2026" title="Permanent link">#</a></h2>
 <p>Last update: May 12, 2026</p>
-<h3 id="fixes_7">Fixes<a class="headerlink" href="#fixes_7" title="Permanent link">#</a></h3>
+<h3 id="fixes_8">Fixes<a class="headerlink" href="#fixes_8" title="Permanent link">#</a></h3>
 <h4 id="cases_1">Cases<a class="headerlink" href="#cases_1" title="Permanent link">#</a></h4>
 <ul>
 <li>Fixed an issue where tags from the case template were automatically merged into the case when creating it via the API, even when the request included an explicit tag list.</li>
@@ -22001,7 +22022,7 @@
 <ul>
 <li>Log entries now correctly include user and request context when Kamon monitoring is turned off.</li>
 </ul>
-<h3 id="security_6">Security<a class="headerlink" href="#security_6" title="Permanent link">#</a></h3>
+<h3 id="security_7">Security<a class="headerlink" href="#security_7" title="Permanent link">#</a></h3>
 <ul>
 <li>HTML, XHTML, and SVG attachments served inline are now sanitized to remove script tags and other unsafe content, preventing cross-site scripting (XSS) attacks.</li>
 </ul>
@@ -22031,7 +22052,7 @@
 <p>The case merging interface has been redesigned for better usability. Recent cases are now highlighted, and search has been simplified to help users quickly find relevant cases.</p>
 <h4 id="direct-link-to-documentation">Direct link to documentation<a class="headerlink" href="#direct-link-to-documentation" title="Permanent link">#</a></h4>
 <p>A direct link to the documentation has been added to the help menu for quicker access.</p>
-<h3 id="fixes_8">Fixes<a class="headerlink" href="#fixes_8" title="Permanent link">#</a></h3>
+<h3 id="fixes_9">Fixes<a class="headerlink" href="#fixes_9" title="Permanent link">#</a></h3>
 <ul>
 <li>Improved QR code readability for multifactor authentication (MFA) in dark mode.</li>
 <li>Fixed a crash related to date format settings.</li>
@@ -22039,7 +22060,7 @@
 <li>Prevented data loss in the connector creation form (MISP and Cortex) after prolonged inactivity.</li>
 <li>Updated the behavior of the Invoke function, Invoke function on an object, and Run an alert feeder endpoints to return errors from the underlying function as HTTP 500 responses.</li>
 </ul>
-<h3 id="security_7">Security<a class="headerlink" href="#security_7" title="Permanent link">#</a></h3>
+<h3 id="security_8">Security<a class="headerlink" href="#security_8" title="Permanent link">#</a></h3>
 <ul>
 <li>Images: Restricted accepted branding image MIME types to PNG, JPG, and JPEG.</li>
 </ul>
