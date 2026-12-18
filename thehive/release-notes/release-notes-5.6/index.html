@@ -19168,6 +19168,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#569-december-17-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6.9 - December 17, 2026
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#568-october-15-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -21856,6 +21867,12 @@
 <p class="admonition-title">Avoid version 5.6.7</p>
 <p>Version 5.6.7 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.6.8. If you run this version, upgrade to the latest 5.6 patch release.</p>
 </div>
+<h2 id="569-december-17-2026">5.6.9 - December 17, 2026<a class="headerlink" href="#569-december-17-2026" title="Permanent link">#</a></h2>
+<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<ul>
+<li>This update fixes one vulnerability. Exploiting it requires a valid TheHive account. No exploitation has been reported to StrangeBee. Further details will be provided in our <a href="https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025">security bulletin</a>, in line with our <a href="https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md">Responsible Vulnerability Disclosure Policy</a>.</li>
+<li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
+</ul>
 <h2 id="568-october-15-2026">5.6.8 - October 15, 2026<a class="headerlink" href="#568-october-15-2026" title="Permanent link">#</a></h2>
 <p>Last update: October 20, 2026</p>
 <h3 id="fixes">Fixes<a class="headerlink" href="#fixes" title="Permanent link">#</a></h3>
@@ -21868,7 +21885,7 @@
 <li>Alerts: Corrected case creation from an alert, which duplicated the alert description and hid the case template description when a template was selected.</li>
 <li>Users: Cleared a dialog that remained open and blocked the interface after deleting a user, and revoked a deleted user's access to private cases, blocking the deletion when that user is the only one with access to a case.</li>
 </ul>
-<h3 id="security">Security<a class="headerlink" href="#security" title="Permanent link">#</a></h3>
+<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in third-party libraries.</li>
 </ul>
@@ -21879,7 +21896,7 @@
 <li>Notifications: Prevented locked and external users from receiving notifications.</li>
 <li>Search: Corrected index handling so the search index is no longer dropped when indexing is turned off, which lets a new index be created correctly.</li>
 </ul>
-<h3 id="security_1">Security<a class="headerlink" href="#security_1" title="Permanent link">#</a></h3>
+<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
 <ul>
 <li>Dependencies: Patched several CVEs reported in a third-party library.</li>
 </ul>
@@ -21890,7 +21907,7 @@
 <li>Search: Corrected observable data search so the <code>like</code> operator now matches substrings correctly.</li>
 <li>Tag autocompletion: Changed tag suggestions to match by prefix instead of substring.</li>
 </ul>
-<h3 id="security_2">Security<a class="headerlink" href="#security_2" title="Permanent link">#</a></h3>
+<h3 id="security_3">Security<a class="headerlink" href="#security_3" title="Permanent link">#</a></h3>
 <ul>
 <li>Case report: Added a banner to report previews noting that HTML is sanitized to prevent cross-site scripting (XSS).</li>
 <li>API: Extended the CSP security header to cover case reports and attachment downloads.</li>
@@ -21908,7 +21925,7 @@
 <ul>
 <li>Corrected dashboard aggregations to handle nested custom fields correctly.</li>
 </ul>
-<h3 id="security_3">Security<a class="headerlink" href="#security_3" title="Permanent link">#</a></h3>
+<h3 id="security_4">Security<a class="headerlink" href="#security_4" title="Permanent link">#</a></h3>
 <ul>
 <li>API: Added HTTP security headers to server responses.</li>
 <li>Case report: Sanitized HTML content in case reports to prevent cross-site scripting (XSS).</li>
@@ -21922,7 +21939,7 @@
 <li>Tasks: Corrected task retrieval within a case, which could return an incomplete list under certain conditions.</li>
 <li>Dashboards: Partial fix for a display issue in time-based charts where the internal field path was shown instead of the configured field name. Performance issues may persist for custom date field aggregations.</li>
 </ul>
-<h3 id="security_4">Security<a class="headerlink" href="#security_4" title="Permanent link">#</a></h3>
+<h3 id="security_5">Security<a class="headerlink" href="#security_5" title="Permanent link">#</a></h3>
 <ul>
 <li>HTML, XHTML, and SVG attachments served inline are now sanitized to remove script tags and prevent XSS attacks.</li>
 <li>Updated third-party libraries to address known security vulnerabilities.</li>
