@@ -13,6 +13,13 @@
 !!! warning "Avoid version 5.6.7"
     Version 5.6.7 contains a regression that drops the alert description from the description field when creating a case from an alert, fixed in version 5.6.8. If you run this version, upgrade to the latest 5.6 patch release.
 
+## 5.6.9 - December 17, 2026
+
+### Security
+
+* This update fixes one vulnerability. Exploiting it requires a valid TheHive account. No exploitation has been reported to StrangeBee. Further details will be provided in our [security bulletin](https://github.com/StrangeBeeCorp/Security?tab=readme-ov-file#2025), in line with our [Responsible Vulnerability Disclosure Policy](https://github.com/StrangeBeeCorp/Security/blob/main/Policies/Vulnerability%20Disclosure%20policy.md).
+* Dependencies: Patched several CVEs reported in third-party libraries.
+
 ## 5.6.8 - October 15, 2026
 
 Last update: October 20, 2026
